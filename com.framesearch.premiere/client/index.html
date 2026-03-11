@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrameSearch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Status Bar -->
+        <div id="status-bar">
+            <div id="connection-status">
+                <span id="status-dot" class="dot disconnected"></span>
+                <span id="status-text">Connecting...</span>
+            </div>
+            <span id="indexed-count"></span>
+        </div>
+
+        <!-- Search -->
+        <div id="search-area">
+            <input type="text" id="search-input" placeholder="Search your media..." autocomplete="off">
+        </div>
+
+        <!-- Source Filter -->
+        <div id="source-filter">
+            <div id="source-filter-header" class="collapsible-header">
+                <span class="arrow">&#9654;</span> Sources Filter
+            </div>
+            <div id="source-filter-body" class="collapsible-body hidden">
+                <div id="source-tree">
+                    <p class="muted">No sources loaded</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results -->
+        <div id="results-area">
+            <div id="results-grid"></div>
+            <p id="results-empty" class="muted hidden">Search to find media</p>
+            <p id="results-loading" class="muted hidden">Searching...</p>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div id="bottom-bar">
+            <label id="timeline-option">
+                <input type="checkbox" id="add-to-timeline"> Add to timeline
+            </label>
+            <button id="import-btn" disabled>Import Selected</button>
+        </div>
+    </div>
+    <script src="lib/CSInterface.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
